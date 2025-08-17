@@ -1,0 +1,25 @@
+Naval Atomic Ideas Graph - Demo URLs
+====================================
+
+STREAMLIT VIEWER (Interactive):
+http://localhost:8501
+
+  Instructions:
+  1. Update file paths in sidebar to:
+     - Graph: atomic_graph_demo/graph.json
+     - Ideas: atomic_graph_demo/ideas.csv
+     - Clips: atomic_graph_demo/clips.csv
+  2. Click "Load Data"
+
+D3.JS VIEWER (Force Graph):
+http://localhost:8000/docs/viewer.html
+
+  Instructions:
+  1. Default path should be: atomic_graph_demo/graph.json
+  2. Click "Load"
+  3. Drag nodes to explore
+
+SAMPLE OUTPUT:
+- Ideas: atomic_graph_demo/ideas.csv (44 concepts)
+- Edges: atomic_graph_demo/edges.csv (211 connections)
+- Editorial: atomic_graph_demo/leverage_card.md

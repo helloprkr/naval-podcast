@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<title>Atomic Ideas Graph Viewer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<style>
+html,body {margin:0;padding:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,Roboto;}
+#hdr {padding:10px 16px;border-bottom:1px solid #eee;display:flex;gap:12px;align-items:center;}
+#graph {width:100%;height:calc(100vh - 56px);}
+.node circle {stroke:#999;stroke-width:1px;}
+.link {stroke:#ccc;stroke-opacity:.6;}
+.label {font-size:12px;pointer-events:none;}
+</style>
+</head><body>
+<div id="hdr">
+<strong>Atomic Ideas Graph</strong>
+<input id="dataUrl" type="text" size="60" placeholder="graph.json path" />
+<button id="loadBtn">Load</button>
+<span style="opacity:.6">Tip: run <code>python3 -m http.server 8000</code> from project root and open via http://localhost:8000/docs/viewer.html</span>
+</div>
+<svg id="graph"></svg>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script>
+const svg = d3.select("#graph");
+const width = window.innerWidth, height = window.innerHeight - 56;
+svg.attr("viewBox", [0,0,width,height]);
+
+function params() {
+const q = new URLSearchParams(location.search);
+return { data: q.get("data") || "atomic_graph_demo/graph.json" };
+}
+
+async function loadGraph(url) {
+const res = await fetch(url);
+if (!res.ok) throw new Error("Failed to fetch " + url);
+const data = await res.json();
+
+svg.selectAll("*").remove();
+const link = svg.append("g").attr("stroke-linecap","round")
+.selectAll("line")
+.data(data.links)
+.join("line")
+.attr("class","link")
+.attr("stroke-width", d => Math.max(1, Math.log((d.weight||1)+1)));
+
+const node = svg.append("g")
+.selectAll("g")
+.data(data.nodes)
+.join("g")
+.attr("class","node");
+
+node.append("circle")
+.attr("r", d => 6 + 14*Math.min(1, (d.pmi_mean||0)/3))
+.attr("fill", "#69b3a2");
+
+node.append("title").text(d => `${d.label}\npmi_mean=${(d.pmi_mean||0).toFixed(2)}\ncentrality=${(d.degree_centrality||0).toFixed(3)}`);
+
+node.append("text")
+.attr("class","label")
+.attr("x", 10).attr("y", 4)
+.text(d => d.label);
+
+const sim = d3.forceSimulation(data.nodes)
+.force("link", d3.forceLink(data.links).id(d=>d.id).distance(d => 120 - 20*Math.min(4,(d.pmi||0))).strength(0.07))
+.force("charge", d3.forceManyBody().strength(-80))
+.force("center", d3.forceCenter(width/2, height/2))
+.on("tick", () => {
+link.attr("x1", d=>d.source.x).attr("y1", d=>d.source.y).attr("x2", d=>d.target.x).attr("y2", d=>d.target.y);
+node.attr("transform", d=>`translate(${d.x},${d.y})`);
+});
+}
+
+document.getElementById("loadBtn").onclick = () => loadGraph(document.getElementById("dataUrl").value || "atomic_graph_demo/graph.json");
+loadGraph(params().data).catch(err => alert(err.message));
+</script>
+</body></html>

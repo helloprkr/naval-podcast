@@ -1,0 +1,30 @@
+# Core
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+networkx>=3.1
+sentence-transformers>=2.2.2
+torch>=2.0.0  # CPU OK
+
+# CLI & Utils
+typer[all]>=0.9.0
+rich>=13.0.0
+python-slugify>=8.0.1
+
+# Data processing
+srt>=3.5.3
+beautifulsoup4>=4.12.0
+requests>=2.31.0
+lxml>=4.9.0
+feedparser>=6.0.0
+youtube-transcript-api>=0.6.2
+readability-lxml>=0.8.1
+
+# Optional: viewer
+streamlit>=1.30.0
+plotly>=5.18.0
+
+# Dev
+pytest>=7.4.0
+black>=23.0.0
+mypy>=1.5.0

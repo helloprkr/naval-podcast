@@ -1,0 +1,1866 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "code media",
+      "rep_quote": "Code and media are permissionless leverage.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "code-media-00000006"
+    },
+    {
+      "label": "compound marvelous",
+      "rep_quote": "Compound interest is a marvelous force.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "compound-marvelous-00000025"
+    },
+    {
+      "label": "direction you're",
+      "rep_quote": "The direction you're heading in matters more than how fast you move.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "direction-you-re-0000001c"
+    },
+    {
+      "label": "dsm-5 level",
+      "rep_quote": "You must have a DSM-5 level attention to detail.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "dsm-5-level-0000001f"
+    },
+    {
+      "label": "editor primarily",
+      "rep_quote": "The editor will be primarily editing the podcast in Descript.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "editor-primarily-0000000a"
+    },
+    {
+      "label": "embrace accountability",
+      "rep_quote": "Embrace accountability and take business risks under your own name.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.16666666666666666,
+      "pmi_mean": 2.0886027113728307,
+      "id": "embrace-accountability-0000002b"
+    },
+    {
+      "label": "good writer",
+      "rep_quote": "You must be a good writer with a nose for design, and you must get things the first time you hear them.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "good-writer-00000020"
+    },
+    {
+      "label": "here's details",
+      "rep_quote": "Here's some more details on what we're looking for.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "here-s-details-0000001e"
+    },
+    {
+      "label": "include links",
+      "rep_quote": "Include links to your best work and your smartest tweet.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "include-links-00000027"
+    },
+    {
+      "label": "it's highly",
+      "rep_quote": "It's often highly technical or creative.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "it-s-highly-0000000f"
+    },
+    {
+      "label": "it's judgment",
+      "rep_quote": "It's much more about judgment than about how hard you work.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "it-s-judgment-00000019"
+    },
+    {
+      "label": "it's knowing",
+      "rep_quote": "It's about knowing what to do, who to do it with, and when to do it.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "it-s-knowing-00000018"
+    },
+    {
+      "label": "judgment underrated.",
+      "rep_quote": "Judgment is underrated.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "judgment-underrated-0000001a"
+    },
+    {
+      "label": "let details",
+      "rep_quote": "Let me give you some details on both of them.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.16666666666666666,
+      "pmi_mean": 2.0886027113728307,
+      "id": "let-details-00000002"
+    },
+    {
+      "label": "leverage capital,",
+      "rep_quote": "You can have leverage through capital, through people, or through products with no marginal cost of replication.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.21428571428571427,
+      "pmi_mean": 2.2096284095154237,
+      "id": "leverage-capital-00000005"
+    },
+    {
+      "label": "leverage force",
+      "rep_quote": "Leverage is a force multiplier for your efforts.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.19047619047619047,
+      "pmi_mean": 2.2000013653630233,
+      "id": "leverage-force-00000004"
+    },
+    {
+      "label": "naval: chief",
+      "rep_quote": "Naval: For the chief of staff position - this role requires someone who understands accountability.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.19047619047619047,
+      "pmi_mean": 2.1133579677930556,
+      "id": "naval-chief-0000002a"
+    },
+    {
+      "label": "naval: let",
+      "rep_quote": "Naval: Let me talk about judgment for a moment.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "naval-let-00000016"
+    },
+    {
+      "label": "naval: principle",
+      "rep_quote": "Naval: One more principle - play long-term games with long-term people.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "naval-principle-00000021"
+    },
+    {
+      "label": "naval: speaking",
+      "rep_quote": "Naval: Speaking of specific knowledge - this is knowledge that you cannot be trained for.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.21428571428571427,
+      "pmi_mean": 2.2096284095154237,
+      "id": "naval-speaking-0000000c"
+    },
+    {
+      "label": "naval: that,",
+      "rep_quote": "Naval: Before we get into that, let me share something about leverage.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.19047619047619047,
+      "pmi_mean": 2.1133579677930556,
+      "id": "naval-that-00000003"
+    },
+    {
+      "label": "nivi: don't",
+      "rep_quote": "Nivi: You don't need experience, but you need to be extremely smart and high-slope.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "nivi-don-t-0000001d"
+    },
+    {
+      "label": "open new",
+      "rep_quote": "We are open to new ideas.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "open-new-00000014"
+    },
+    {
+      "label": "outsourced automated.",
+      "rep_quote": "It cannot be outsourced or automated.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "outsourced-automated-00000010"
+    },
+    {
+      "label": "part-time role,",
+      "rep_quote": "This is a part-time role, but there's infinite room to get into more challenging and creative problems.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "part-time-role-00000015"
+    },
+    {
+      "label": "people ability",
+      "rep_quote": "The people who have the ability to fail in public under their own names actually gain a lot of power.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.11904761904761904,
+      "pmi_mean": 2.2866447627346287,
+      "id": "people-ability-0000002d"
+    },
+    {
+      "label": "podcast",
+      "rep_quote": "Nivi: If you're already working on another podcast, don't hesitate to contact us.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.7142857142857142,
+      "pmi_mean": 1.0158749332953336,
+      "id": "podcast-00000000"
+    },
+    {
+      "label": "returns life,",
+      "rep_quote": "All the returns in life, whether in wealth, relationships, or knowledge, come from compound interest.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "returns-life-00000022"
+    },
+    {
+      "label": "right thing",
+      "rep_quote": "When you find the right thing to do, and the right people to do it with, invest deeply.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "right-thing-00000023"
+    },
+    {
+      "label": "shorter email,",
+      "rep_quote": "The shorter your email, the better.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.21428571428571427,
+      "pmi_mean": 2.132612056119897,
+      "id": "shorter-email-00000029"
+    },
+    {
+      "label": "society reward",
+      "rep_quote": "Society will reward you with responsibility, equity, and leverage.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.14285714285714285,
+      "pmi_mean": 2.2866447627346287,
+      "id": "society-reward-0000002c"
+    },
+    {
+      "label": "society train",
+      "rep_quote": "If society can train you, it can train someone else and replace you.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.21428571428571427,
+      "pmi_mean": 2.2096284095154237,
+      "id": "society-train-0000000d"
+    },
+    {
+      "label": "specific knowledge",
+      "rep_quote": "Specific knowledge is found by pursuing your genuine curiosity and passion rather than whatever is hot right now.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.21428571428571427,
+      "pmi_mean": 2.2096284095154237,
+      "id": "specific-knowledge-0000000e"
+    },
+    {
+      "label": "sticking decades",
+      "rep_quote": "Sticking with it for decades is really how you make the big returns.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "sticking-decades-00000024"
+    },
+    {
+      "label": "tell hard",
+      "rep_quote": "Tell us about a hard problem you've solved, new knowledge you're creating for fun, and share something you've made with AI.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "tell-hard-00000028"
+    },
+    {
+      "label": "they'll editing",
+      "rep_quote": "They'll be editing the transcripts for clarity and posting videos to social media to get Naval's ideas into the hands of 8 billion people on planet Earth.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "they-ll-editing-0000000b"
+    },
+    {
+      "label": "they're leverage",
+      "rep_quote": "They're the leverage of the new rich.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "they-re-leverage-00000007"
+    },
+    {
+      "label": "time, judgment",
+      "rep_quote": "You have to put in the time, but the judgment is more important.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "time-judgment-0000001b"
+    },
+    {
+      "label": "want wealthy,",
+      "rep_quote": "If you want to get wealthy, you need to figure out which form of leverage you can apply to your specific knowledge.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "want-wealthy-00000008"
+    },
+    {
+      "label": "wealth working",
+      "rep_quote": "Wealth is not about working hard.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.2866447627346287,
+      "id": "wealth-working-00000017"
+    },
+    {
+      "label": "you'll learn",
+      "rep_quote": "You'll learn more with us.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "you-ll-learn-00000012"
+    },
+    {
+      "label": "you're interested",
+      "rep_quote": "If you're not interested in either of these, you can move on to the next episode.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.14285714285714285,
+      "pmi_mean": 2.055595702812531,
+      "id": "you-re-interested-00000001"
+    },
+    {
+      "label": "you're producer",
+      "rep_quote": "If you're more of a producer than an editor, feel free to get in touch anyway.",
+      "first_seen": "2020-01-01",
+      "last_seen": "2020-01-01",
+      "degree_centrality": 0.23809523809523808,
+      "pmi_mean": 2.14801532678137,
+      "id": "you-re-producer-00000013"
+    }
+  ],
+  "links": [
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "editor-primarily-0000000a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "let-details-00000002"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "leverage-capital-00000005"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "leverage-force-00000004"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "naval-that-00000003"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "they-ll-editing-0000000b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "code-media-00000006",
+      "target": "you-re-interested-00000001"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "good-writer-00000020"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "include-links-00000027"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "naval-chief-0000002a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "naval-principle-00000021"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "returns-life-00000022"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "right-thing-00000023"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "shorter-email-00000029"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "compound-marvelous-00000025",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "dsm-5-level-0000001f"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "good-writer-00000020"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "here-s-details-0000001e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "it-s-judgment-00000019"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "it-s-knowing-00000018"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "judgment-underrated-0000001a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "naval-principle-00000021"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "nivi-don-t-0000001d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "direction-you-re-0000001c",
+      "target": "wealth-working-00000017"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "good-writer-00000020"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "here-s-details-0000001e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "judgment-underrated-0000001a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "naval-principle-00000021"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "nivi-don-t-0000001d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "returns-life-00000022"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "right-thing-00000023"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "dsm-5-level-0000001f",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "it-s-highly-0000000f"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "leverage-capital-00000005"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "naval-speaking-0000000c"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "society-train-0000000d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "specific-knowledge-0000000e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "they-ll-editing-0000000b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "editor-primarily-0000000a",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "embrace-accountability-0000002b",
+      "target": "include-links-00000027"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "embrace-accountability-0000002b",
+      "target": "naval-chief-0000002a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "embrace-accountability-0000002b",
+      "target": "people-ability-0000002d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "embrace-accountability-0000002b",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "embrace-accountability-0000002b",
+      "target": "shorter-email-00000029"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "embrace-accountability-0000002b",
+      "target": "society-reward-0000002c"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "embrace-accountability-0000002b",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "good-writer-00000020",
+      "target": "here-s-details-0000001e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "good-writer-00000020",
+      "target": "naval-principle-00000021"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "good-writer-00000020",
+      "target": "nivi-don-t-0000001d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "good-writer-00000020",
+      "target": "returns-life-00000022"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "good-writer-00000020",
+      "target": "right-thing-00000023"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "good-writer-00000020",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "good-writer-00000020",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "here-s-details-0000001e",
+      "target": "it-s-judgment-00000019"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "here-s-details-0000001e",
+      "target": "judgment-underrated-0000001a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "here-s-details-0000001e",
+      "target": "naval-principle-00000021"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "here-s-details-0000001e",
+      "target": "nivi-don-t-0000001d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "here-s-details-0000001e",
+      "target": "returns-life-00000022"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "here-s-details-0000001e",
+      "target": "right-thing-00000023"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "here-s-details-0000001e",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "include-links-00000027",
+      "target": "naval-chief-0000002a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "include-links-00000027",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "include-links-00000027",
+      "target": "returns-life-00000022"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "include-links-00000027",
+      "target": "right-thing-00000023"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "include-links-00000027",
+      "target": "shorter-email-00000029"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "include-links-00000027",
+      "target": "society-reward-0000002c"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "include-links-00000027",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "include-links-00000027",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "naval-speaking-0000000c"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "open-new-00000014"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "outsourced-automated-00000010"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "society-train-0000000d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "specific-knowledge-0000000e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "they-ll-editing-0000000b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-highly-0000000f",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-judgment-00000019",
+      "target": "it-s-knowing-00000018"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-judgment-00000019",
+      "target": "judgment-underrated-0000001a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-judgment-00000019",
+      "target": "naval-let-00000016"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-judgment-00000019",
+      "target": "nivi-don-t-0000001d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-judgment-00000019",
+      "target": "open-new-00000014"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-judgment-00000019",
+      "target": "part-time-role-00000015"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-judgment-00000019",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-judgment-00000019",
+      "target": "wealth-working-00000017"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-knowing-00000018",
+      "target": "judgment-underrated-0000001a"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-knowing-00000018",
+      "target": "naval-let-00000016"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-knowing-00000018",
+      "target": "nivi-don-t-0000001d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-knowing-00000018",
+      "target": "open-new-00000014"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-knowing-00000018",
+      "target": "part-time-role-00000015"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-knowing-00000018",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-knowing-00000018",
+      "target": "wealth-working-00000017"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "it-s-knowing-00000018",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "judgment-underrated-0000001a",
+      "target": "naval-let-00000016"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "judgment-underrated-0000001a",
+      "target": "nivi-don-t-0000001d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "judgment-underrated-0000001a",
+      "target": "part-time-role-00000015"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "judgment-underrated-0000001a",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "judgment-underrated-0000001a",
+      "target": "wealth-working-00000017"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "let-details-00000002",
+      "target": "leverage-capital-00000005"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "let-details-00000002",
+      "target": "leverage-force-00000004"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "let-details-00000002",
+      "target": "naval-that-00000003"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "let-details-00000002",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "let-details-00000002",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "let-details-00000002",
+      "target": "you-re-interested-00000001"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-capital-00000005",
+      "target": "leverage-force-00000004"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-capital-00000005",
+      "target": "naval-that-00000003"
+    },
+    {
+      "weight": 2.0,
+      "pmi": 1.5934975837617853,
+      "evidence_examples": "EP0001:0;EP0001:0",
+      "source": "leverage-capital-00000005",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-capital-00000005",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-capital-00000005",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-capital-00000005",
+      "target": "you-re-interested-00000001"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-force-00000004",
+      "target": "naval-that-00000003"
+    },
+    {
+      "weight": 2.0,
+      "pmi": 1.5934975837617853,
+      "evidence_examples": "EP0001:0;EP0001:0",
+      "source": "leverage-force-00000004",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-force-00000004",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-force-00000004",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "leverage-force-00000004",
+      "target": "you-re-interested-00000001"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-chief-0000002a",
+      "target": "people-ability-0000002d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-chief-0000002a",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-chief-0000002a",
+      "target": "shorter-email-00000029"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-chief-0000002a",
+      "target": "society-reward-0000002c"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-chief-0000002a",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-let-00000016",
+      "target": "open-new-00000014"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-let-00000016",
+      "target": "part-time-role-00000015"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-let-00000016",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-let-00000016",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-let-00000016",
+      "target": "wealth-working-00000017"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-let-00000016",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-let-00000016",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-principle-00000021",
+      "target": "nivi-don-t-0000001d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-principle-00000021",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-principle-00000021",
+      "target": "returns-life-00000022"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-principle-00000021",
+      "target": "right-thing-00000023"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-principle-00000021",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-speaking-0000000c",
+      "target": "outsourced-automated-00000010"
+    },
+    {
+      "weight": 2.0,
+      "pmi": 1.5934975837617853,
+      "evidence_examples": "EP0001:0;EP0001:0",
+      "source": "naval-speaking-0000000c",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-speaking-0000000c",
+      "target": "society-train-0000000d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-speaking-0000000c",
+      "target": "specific-knowledge-0000000e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-speaking-0000000c",
+      "target": "they-ll-editing-0000000b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-speaking-0000000c",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-speaking-0000000c",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-that-00000003",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-that-00000003",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-that-00000003",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "naval-that-00000003",
+      "target": "you-re-interested-00000001"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "nivi-don-t-0000001d",
+      "target": "returns-life-00000022"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "nivi-don-t-0000001d",
+      "target": "time-judgment-0000001b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "open-new-00000014",
+      "target": "outsourced-automated-00000010"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "open-new-00000014",
+      "target": "part-time-role-00000015"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "open-new-00000014",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "open-new-00000014",
+      "target": "wealth-working-00000017"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "open-new-00000014",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "open-new-00000014",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "outsourced-automated-00000010",
+      "target": "part-time-role-00000015"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "outsourced-automated-00000010",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "outsourced-automated-00000010",
+      "target": "society-train-0000000d"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "outsourced-automated-00000010",
+      "target": "specific-knowledge-0000000e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "outsourced-automated-00000010",
+      "target": "they-ll-editing-0000000b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "outsourced-automated-00000010",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "outsourced-automated-00000010",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "part-time-role-00000015",
+      "target": "podcast-00000000"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "part-time-role-00000015",
+      "target": "wealth-working-00000017"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "part-time-role-00000015",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "part-time-role-00000015",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "people-ability-0000002d",
+      "target": "shorter-email-00000029"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "people-ability-0000002d",
+      "target": "society-reward-0000002c"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "people-ability-0000002d",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "returns-life-00000022"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "right-thing-00000023"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "shorter-email-00000029"
+    },
+    {
+      "weight": 2.0,
+      "pmi": 1.5934975837617853,
+      "evidence_examples": "EP0001:0;EP0001:0",
+      "source": "podcast-00000000",
+      "target": "society-train-0000000d"
+    },
+    {
+      "weight": 2.0,
+      "pmi": 1.5934975837617853,
+      "evidence_examples": "EP0001:0;EP0001:0",
+      "source": "podcast-00000000",
+      "target": "specific-knowledge-0000000e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "they-ll-editing-0000000b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "you-re-interested-00000001"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 0.9003504032020432,
+      "evidence_examples": "EP0001:0",
+      "source": "podcast-00000000",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "returns-life-00000022",
+      "target": "right-thing-00000023"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "returns-life-00000022",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "right-thing-00000023",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "right-thing-00000023",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "shorter-email-00000029",
+      "target": "society-reward-0000002c"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "shorter-email-00000029",
+      "target": "sticking-decades-00000024"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "shorter-email-00000029",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "society-reward-0000002c",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "society-train-0000000d",
+      "target": "specific-knowledge-0000000e"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "society-train-0000000d",
+      "target": "they-ll-editing-0000000b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "society-train-0000000d",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "society-train-0000000d",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "specific-knowledge-0000000e",
+      "target": "they-ll-editing-0000000b"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "specific-knowledge-0000000e",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "specific-knowledge-0000000e",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "sticking-decades-00000024",
+      "target": "tell-hard-00000028"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "they-ll-editing-0000000b",
+      "target": "they-re-leverage-00000007"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "they-ll-editing-0000000b",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "they-re-leverage-00000007",
+      "target": "want-wealthy-00000008"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "time-judgment-0000001b",
+      "target": "wealth-working-00000017"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "wealth-working-00000017",
+      "target": "you-ll-learn-00000012"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "wealth-working-00000017",
+      "target": "you-re-producer-00000013"
+    },
+    {
+      "weight": 1.0,
+      "pmi": 2.2866447627346287,
+      "evidence_examples": "EP0001:0",
+      "source": "you-ll-learn-00000012",
+      "target": "you-re-producer-00000013"
+    }
+  ]
+}
