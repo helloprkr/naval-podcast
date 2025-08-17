@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Naval Podcast Atomic Ideas
 
 This project transforms Naval Ravikant's podcast catalog into an "Atomic Ideas Graph" (AIG). It extracts key ideas, connects them based on their relationships, and provides tools to explore and create content from Naval's wisdom.
@@ -42,3 +43,6 @@ For detailed technical instructions, see `TECHNICAL_README.md`.
 ---
 
 This repository contains the tools to build and explore a knowledge graph from Naval Ravikant's podcasts.
+=======
+# naval-podcast
+>>>>>>> 11949421807a28b5a953a75d71618b75832ce12f
