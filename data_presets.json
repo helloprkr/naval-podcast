@@ -1,0 +1,26 @@
+{
+  "presets": {
+    "demo": {
+      "name": "Demo Dataset (43 ideas)",
+      "description": "Small demo dataset for testing",
+      "graph": "atomic_graph_demo/graph.json",
+      "ideas": "atomic_graph_demo/ideas.csv",
+      "clips": "atomic_graph_demo/clips.csv"
+    },
+    "naval_full": {
+      "name": "Naval Full Dataset (3,126 ideas)",
+      "description": "Complete Naval podcast dataset with all episodes",
+      "graph": "atomic_graph_naval/graph.json",
+      "ideas": "atomic_graph_naval/ideas.csv",
+      "clips": "atomic_graph_naval/clips.csv"
+    },
+    "current": {
+      "name": "Current Build (43 ideas)",
+      "description": "Most recent build output",
+      "graph": "atomic_graph/graph.json",
+      "ideas": "atomic_graph/ideas.csv",
+      "clips": "atomic_graph/clips.csv"
+    }
+  },
+  "default": "naval_full"
+}

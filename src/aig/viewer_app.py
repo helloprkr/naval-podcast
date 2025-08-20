@@ -24,19 +24,64 @@ st.set_page_config(
 st.title("🧠 Atomic Ideas Graph Explorer")
 st.markdown("### Explore Naval's ideas and their connections")
 
-# Default paths
-default_graph = "atomic_graph/graph.json"
-default_ideas = "atomic_graph/ideas.csv"
-default_clips = "atomic_graph/clips.csv"
+# Load presets
+def load_presets():
+    """Load data presets from configuration file."""
+    preset_file = Path("data_presets.json")
+    if preset_file.exists():
+        with open(preset_file, 'r') as f:
+            return json.load(f)
+    return None
+
+# Default paths - now points to Naval full dataset
+default_graph = "atomic_graph_naval/graph.json"
+default_ideas = "atomic_graph_naval/ideas.csv"
+default_clips = "atomic_graph_naval/clips.csv"
+
+# Initialize paths in session state if not present
+if 'graph_path' not in st.session_state:
+    st.session_state.graph_path = default_graph
+    st.session_state.ideas_path = default_ideas
+    st.session_state.clips_path = default_clips
 
 # Sidebar for file selection
 with st.sidebar:
     st.header("Data Files")
-    graph_path = st.text_input("Graph JSON path", value=default_graph)
-    ideas_path = st.text_input("Ideas CSV path", value=default_ideas)
-    clips_path = st.text_input("Clips CSV path", value=default_clips)
     
-    load_button = st.button("Load Data", type="primary")
+    # Load and display presets
+    presets_config = load_presets()
+    if presets_config:
+        st.subheader("Quick Load Presets")
+        preset_names = list(presets_config['presets'].keys())
+        preset_labels = [presets_config['presets'][p]['name'] for p in preset_names]
+        
+        selected_preset_idx = st.selectbox(
+            "Choose a dataset:",
+            range(len(preset_names)),
+            format_func=lambda x: preset_labels[x],
+            index=preset_names.index(presets_config.get('default', 'naval_full'))
+        )
+        
+        selected_preset = preset_names[selected_preset_idx]
+        preset_data = presets_config['presets'][selected_preset]
+        
+        st.info(preset_data['description'])
+        
+        if st.button("Load Preset", type="primary", use_container_width=True):
+            st.session_state.graph_path = preset_data['graph']
+            st.session_state.ideas_path = preset_data['ideas']
+            st.session_state.clips_path = preset_data['clips']
+            st.rerun()
+        
+        st.divider()
+        st.subheader("Custom Paths")
+    
+    graph_path = st.text_input("Graph JSON path", value=st.session_state.graph_path)
+    ideas_path = st.text_input("Ideas CSV path", value=st.session_state.ideas_path)
+    clips_path = st.text_input("Clips CSV path", value=st.session_state.clips_path)
+    
+    st.divider()
+    load_button = st.button("Load Data", type="secondary", use_container_width=True)
 
 # Initialize session state
 if 'data_loaded' not in st.session_state:
@@ -44,6 +89,25 @@ if 'data_loaded' not in st.session_state:
     st.session_state.G = None
     st.session_state.ideas_df = None
     st.session_state.clips_df = None
+    st.session_state.current_paths = None
+    st.session_state.auto_load_attempted = False
+
+# Update session state if paths changed
+if graph_path != st.session_state.graph_path:
+    st.session_state.graph_path = graph_path
+if ideas_path != st.session_state.ideas_path:
+    st.session_state.ideas_path = ideas_path
+if clips_path != st.session_state.clips_path:
+    st.session_state.clips_path = clips_path
+
+# Auto-load Naval data on first run
+if not st.session_state.auto_load_attempted and not st.session_state.data_loaded:
+    st.session_state.auto_load_attempted = True
+    # Check if Naval data exists
+    if (Path(st.session_state.graph_path).exists() and 
+        Path(st.session_state.ideas_path).exists() and 
+        Path(st.session_state.clips_path).exists()):
+        load_button = True  # Trigger automatic loading
 
 # Load data
 if load_button:
@@ -52,7 +116,8 @@ if load_button:
         st.session_state.ideas_df = pd.read_csv(ideas_path)
         st.session_state.clips_df = pd.read_csv(clips_path)
         st.session_state.data_loaded = True
-        st.success("Data loaded successfully!")
+        st.session_state.current_paths = (graph_path, ideas_path, clips_path)
+        st.success(f"Data loaded successfully! Found {len(st.session_state.ideas_df)} ideas.")
     except Exception as e:
         st.error(f"Error loading data: {str(e)}")
 
@@ -145,6 +210,15 @@ if st.session_state.data_loaded:
         st.write(f"**Total Connections:** {len(G.edges)}")
         st.write(f"**Total Clips:** {len(clips_df)}")
         st.write(f"**Total Episodes:** {ideas_df['episodes'].str.split('|').explode().nunique()}")
+        
+        # Show current dataset info
+        st.divider()
+        st.subheader("📁 Current Dataset")
+        if st.session_state.current_paths:
+            current_graph, current_ideas, current_clips = st.session_state.current_paths
+            st.caption(f"Graph: {current_graph}")
+            st.caption(f"Ideas: {current_ideas}")
+            st.caption(f"Clips: {current_clips}")
 
 else:
     st.info("👈 Please load the data files using the sidebar to begin exploring.")
