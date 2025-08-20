@@ -1,0 +1,97 @@
+--- temp_merge/session_root/start-session.md	2025-03-12 16:35:35
++++ temp_merge/session_ai/start-session.md	2025-03-12 16:35:35
+@@ -1,36 +1,67 @@
+-# Start Session Instructions
++# Start Session Protocol
+ 
+-1. Locate and analyze the most recent status update file in the `.ai/status/` directory (format: `YYYY-MM-DD.md`).
++## Purpose
++This document initiates a new AI assistant session, establishing the context, goals, and working memory for the current development task.
+ 
+-2. Understand the current project state, recent decisions, and prepare to assist with outlined next steps.
++## Session Information
+ 
+-3. Create a new status file for the current session in `.ai/status/` with format `YYYY-MM-DD.md` that includes:
+-   
+-   ```markdown
+-   # Session Update: YYYY-MM-DD
+-   
+-   ## Timestamp
+-   - **Creation Time**: YYYY-MM-DD HH:MM:SS UTC
+-   - **Last Updated**: YYYY-MM-DD HH:MM:SS UTC
+-   - **Session Duration**: In progress
+-   - **Contributors**: [list of contributors]
+-   - **Related Sessions**: [link to most recent status file]
+-   ```
+-   
+-   Use the current UTC time: `date -u +"%Y-%m-%d %H:%M:%S UTC"` for "Creation Time" and "Last Updated".
++### Project
++[Project Name]
+ 
+-4. If no specific task is requested:
++### Task
++[Brief description of the current task or feature being implemented]
+ 
+-   - List all next steps from the latest session.
+-   - Suggest which step to take first, providing a brief rationale.
+-   - Be ready to address any challenges or blockers mentioned.
++### Goals
++- [Primary goal 1]
++- [Primary goal 2]
++- [Additional goals as needed]
+ 
+-5. Provide context-aware assistance throughout the session, referencing the status update when discussing project status or next steps.
++## Context Files
++Include relevant files for this session:
+ 
+-6. Be prepared to help implement tasks and features listed in the Next Steps section, recalling relevant details for specific components or code areas.
++```
++@import .ai/codex/codex.md
++@import path/to/relevant/file1.js
++@import path/to/relevant/file2.js
++```
+ 
+-7. Throughout the session, periodically update the "Last Updated" timestamp in the current session file.
++## Relevant Blueprints
++If implementing a specific architecture pattern:
+ 
+-8. At the end of the session, create a new status update using the guidelines in `end-session.md`.
++```
++@import .ai/blueprints/[relevant-blueprint]/README.md
++```
+ 
+-9. Refer to `.ai/status/timestamp-template.md` for the complete timestamp procedure guidelines.
++## Implementation Plan
++1. [Step 1]
++2. [Step 2]
++3. [Step 3]
++...
++
++## Rules and Constraints
++- [Any specific requirements or constraints for this implementation]
++- [Coding standards to follow]
++- [Performance considerations]
++
++## Related Resources
++- [Links to documentation]
++- [Links to existing implementations]
++- [Other helpful resources]
++
++## Previous Session Context
++If continuing from a previous session:
++
++```
++@import .ai/status/[previous-session-date].md
++```
++
++---
++
++**Instructions for AI Assistant:**
++
++1. Review the provided context files
++2. Understand the implementation plan and requirements
++3. Maintain this session context throughout our interaction
++4. Help implement the described task following the specified rules and constraints
++5. Document any learnings, errors, and solutions encountered during this session
++6. When the session ends, help create a status document using the end-session template
+\ No newline at end of file

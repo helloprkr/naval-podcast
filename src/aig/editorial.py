@@ -40,14 +40,72 @@ def top_neighbors_by_pmi(G: nx.Graph, idea_id: str, k: int = 3) -> List[Tuple[st
     nbrs.sort(key=lambda x: x[1], reverse=True)
     return nbrs[:k]
 
-def select_best_quotes(clips_df: pd.DataFrame, idea_ids: List[str], n: int = 5) -> pd.DataFrame:
-    """Simple readability heuristic: quote length near 140 chars."""
+def select_best_quotes(clips_df: pd.DataFrame, idea_ids: List[str], n: int = 5, 
+                       context_seconds: float = 0) -> pd.DataFrame:
+    """
+    Select best quotes with optional context window.
+    
+    Args:
+        clips_df: DataFrame with clips
+        idea_ids: List of idea IDs to select quotes from
+        n: Number of quotes to select
+        context_seconds: Seconds of context to include (0 = no context)
+    
+    Returns:
+        DataFrame with selected quotes and optional context
+    """
     subset = clips_df[clips_df["idea_id"].isin(idea_ids)].copy()
     if subset.empty:
         return subset
+    
+    # Original scoring based on ideal length
     subset["qlen"] = subset["quote"].str.len().clip(1, 500)
     subset["score"] = -((subset["qlen"] - 140.0).abs())
-    return subset.sort_values(["score"]).head(n)
+    
+    # Sort and select top n
+    best_quotes = subset.sort_values(["score"]).head(n).copy()
+    
+    # Add context if requested
+    if context_seconds > 0 and not best_quotes.empty:
+        # Add context fields
+        best_quotes["context_before"] = ""
+        best_quotes["context_after"] = ""
+        
+        for idx, row in best_quotes.iterrows():
+            episode_id = row["episode_id"]
+            start_s = row["start_s"]
+            end_s = row["end_s"]
+            
+            # Find adjacent clips from same episode within context window
+            episode_clips = clips_df[
+                (clips_df["episode_id"] == episode_id) & 
+                (clips_df.index != idx)
+            ].copy()
+            
+            if not episode_clips.empty:
+                # Find clips before (within context_seconds)
+                before_clips = episode_clips[
+                    (episode_clips["end_s"] <= start_s) & 
+                    (episode_clips["end_s"] >= start_s - context_seconds)
+                ].sort_values("end_s", ascending=False)
+                
+                if not before_clips.empty:
+                    # Take closest clip before
+                    context_before = before_clips.iloc[0]["quote"]
+                    best_quotes.at[idx, "context_before"] = context_before
+                
+                # Find clips after (within context_seconds)
+                after_clips = episode_clips[
+                    (episode_clips["start_s"] >= end_s) & 
+                    (episode_clips["start_s"] <= end_s + context_seconds)
+                ].sort_values("start_s")
+                
+                if not after_clips.empty:
+                    # Take closest clip after
+                    context_after = after_clips.iloc[0]["quote"]
+                    best_quotes.at[idx, "context_after"] = context_after
+    
+    return best_quotes
 
 def make_index_card_md(
     ideas_df: pd.DataFrame,

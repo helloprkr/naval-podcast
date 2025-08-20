@@ -1,4 +1,4 @@
-#!/usr/bin/env bash
+1#!/usr/bin/env bash
 set -euo pipefail
 
 echo "🚀 Setting up Atomic Ideas Graph for Naval's Podcast"

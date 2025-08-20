@@ -18,3 +18,15 @@ tqdm>=4.66
 yt-dlp>=2024.10.22
 typer>=0.9.0
 rich>=13.7
+
+faiss-cpu>=1.8.0.post1 ; platform_machine != "arm64" or sys_platform != "darwin"
+# For Apple Silicon, faiss often needs conda; we auto-fallback to sklearn if faiss import fails:
+# scikit-learn already included above
+
+# LLM providers (optional; auto-detected)
+openai>=1.40.0
+anthropic>=0.30.0
+ollama>=0.3.0
+
+# Optional: sentiment analysis
+vaderSentiment>=3.3.2

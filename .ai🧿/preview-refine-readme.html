@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Refine README.md Preview</title>
+    <style>
+        /* GitHub-like styling */
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+            font-size: 16px;
+            line-height: 1.5;
+            color: #24292e;
+            background-color: #fff;
+            max-width: 1012px;
+            margin: 0 auto;
+            padding: 40px;
+        }
+        .github-container {
+            border: 1px solid #e1e4e8;
+            border-radius: 6px;
+            box-shadow: 0 1px 0 rgba(27, 31, 35, 0.04);
+            padding: 16px;
+            background-color: #fff;
+        }
+        .github-header {
+            display: flex;
+            align-items: center;
+            background-color: #f6f8fa;
+            border-bottom: 1px solid #e1e4e8;
+            padding: 16px;
+            margin: -16px -16px 16px -16px;
+            border-radius: 6px 6px 0 0;
+        }
+        .github-header img {
+            width: 32px;
+            height: 32px;
+            margin-right: 8px;
+        }
+        h1 {
+            font-size: 2em;
+            border-bottom: 1px solid #eaecef;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            padding-bottom: .3em;
+        }
+        h2 {
+            font-size: 1.5em;
+            border-bottom: 1px solid #eaecef;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+            padding-bottom: .3em;
+        }
+        h3 {
+            font-size: 1.25em;
+            margin-top: 24px;
+            margin-bottom: 16px;
+            font-weight: 600;
+        }
+        p {
+            margin-top: 0;
+            margin-bottom: 16px;
+        }
+        a {
+            color: #0366d6;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        pre {
+            background-color: #f6f8fa;
+            border-radius: 3px;
+            font-size: 85%;
+            line-height: 1.45;
+            overflow: auto;
+            padding: 16px;
+            margin-top: 0;
+            margin-bottom: 16px;
+        }
+        code {
+            background-color: rgba(27, 31, 35, 0.05);
+            border-radius: 3px;
+            font-size: 85%;
+            margin: 0;
+            padding: 0.2em 0.4em;
+            font-family: SFMono-Regular, Consolas, "Liberation Mono", Menlo, monospace;
+        }
+        pre code {
+            background-color: transparent;
+            border: 0;
+            display: inline;
+            line-height: inherit;
+            margin: 0;
+            max-width: auto;
+            overflow: visible;
+            padding: 0;
+            word-wrap: normal;
+        }
+        blockquote {
+            padding: 0 1em;
+            color: #6a737d;
+            border-left: 0.25em solid #dfe2e5;
+            margin: 0 0 16px 0;
+        }
+        img {
+            max-width: 100%;
+            box-sizing: content-box;
+        }
+        iframe {
+            border: 1px solid #ddd;
+            border-radius: 6px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 0.25em 0.4em;
+            font-size: 75%;
+            font-weight: 700;
+            line-height: 1;
+            text-align: center;
+            white-space: nowrap;
+            vertical-align: baseline;
+            border-radius: 0.25rem;
+            color: #fff;
+            background-color: #28a745;
+            margin-right: 4px;
+        }
+        .contributor-images {
+            display: flex;
+            flex-wrap: wrap;
+        }
+        .contributor-images img {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            margin-right: 8px;
+            margin-bottom: 8px;
+        }
+        .role-buttons button {
+            margin-right: 8px;
+            padding: 8px 16px;
+            background-color: #fafbfc;
+            border: 1px solid rgba(27, 31, 35, 0.15);
+            border-radius: 6px;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+        }
+        .role-buttons button:hover {
+            background-color: #f3f4f6;
+        }
+        .doc-section {
+            margin-top: 16px;
+            padding: 16px;
+            background-color: #f6f8fa;
+            border: 1px solid #e1e4e8;
+            border-radius: 6px;
+        }
+        /* Tippy tooltip styling */
+        .tippy-box {
+            background-color: #24292e;
+            color: #fff;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+        /* GitHub-like button */
+        .github-button {
+            padding: 8px 16px;
+            background-color: #2ea44f;
+            color: white;
+            border: 1px solid rgba(27, 31, 35, .15);
+            border-radius: 6px;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+        }
+        .github-button:hover {
+            background-color: #2c974b;
+        }
+    </style>
+    <!-- Include Tippy.js CDN -->
+    <link rel="stylesheet" href="https://unpkg.com/tippy.js@6/dist/tippy.css" />
+    <script src="https://unpkg.com/@popperjs/core@2"></script>
+    <script src="https://unpkg.com/tippy.js@6"></script>
+</head>
+<body>
+    <div class="github-container">
+        <div class="github-header">
+            <img src="https://avatars.githubusercontent.com/u/79031612?s=200&v=4" alt="Refine Logo">
+            <h3 style="margin: 0;">refinedev / refine</h3>
+        </div>
+
+        <article class="markdown-body">
+            <h1>Refine - The React-based Data Management Framework 🚀</h1>
+            
+            <p>
+                <a href="https://github.com/refinedev/refine/blob/master/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License"></a>
+                <a href="https://github.com/refinedev/refine/releases"><img src="https://img.shields.io/github/release/refinedev/refine.svg" alt="Release"></a>
+                <a href="https://github.com/refinedev/refine/stargazers"><img src="https://img.shields.io/github/stars/refinedev/refine.svg" alt="Stars"></a>
+                <a href="https://discord.gg/refine"><img src="https://img.shields.io/discord/837692625737613362.svg?label=Discord&logo=discord&logoColor=white" alt="Discord"></a>
+                <a href="https://twitter.com/refine_dev"><img src="https://img.shields.io/twitter/follow/refine_dev.svg?style=social&label=Follow"></a>
+            </p>
+            
+            <h2>📖 Introduction</h2>
+            
+            <p><strong>Refine</strong> is a React-based framework for building data-intensive applications in no time ✨ It offers lots of out-of-the box functionality for rapid development, without compromising type safety, customization, or project structure. And it's headless by design — you may easily integrate any UI library of your choice.</p>
+            
+            <h2>🛠️ Installation</h2>
+            
+            <pre><code>npm install @refinedev/refine</code></pre>
+            
+            <h2>🚦 Quick Start Guide</h2>
+            
+            <p>Let's start with a basic CRUD application:</p>
+            
+            <pre><code>import { Refine } from "@refinedev/core";
+import dataProvider from "@refinedev/simple-rest";
+import routerProvider from "@refinedev/react-router-v6";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+// Import your components
+import { PostList, PostCreate, PostEdit, PostShow } from "./pages/posts";
+
+const App = () => {
+    return (
+        &lt;BrowserRouter&gt;
+            &lt;Refine
+                dataProvider={dataProvider("https://api.fake-rest.refine.dev")}
+                routerProvider={routerProvider}
+                resources={[
+                    {
+                        name: "posts",
+                        list: PostList,
+                        create: PostCreate,
+                        edit: PostEdit,
+                        show: PostShow,
+                    },
+                ]}
+            /&gt;
+        &lt;/BrowserRouter&gt;
+    );
+};</code></pre>
+            
+            <h2>🎬 Demo - CRUD Operations in Seconds</h2>
+            
+            <img src="https://refine.ams3.cdn.digitaloceanspaces.com/website/static/img/gif/refine-example.gif" alt="Refine CRUD Demo">
+            
+            <h2>🧪 Interactive Code Playground</h2>
+            
+            <p>Try Refine in your browser with our interactive demo:</p>
+            
+            <!-- CodeSandbox iframe would be here -->
+            <div style="text-align: center; margin: 32px 0;">
+                <button class="github-button">Open CodeSandbox Demo</button>
+            </div>
+            
+            <h2>⚙️ Adaptive Documentation</h2>
+            
+            <div class="role-buttons">
+                <button onclick="setRole('user')">👤 User</button>
+                <button onclick="setRole('developer')">💻 Developer</button>
+                <button onclick="setRole('contributor')">🛠️ Contributor</button>
+            </div>
+            
+            <div id="user" class="doc-section">
+                <h3>For Users</h3>
+                <p>Refine offers an intuitive API for building admin panels, dashboards, and CRUD applications. Here's how to get started:</p>
+                <ul>
+                    <li>Install with <code>npm install @refinedev/refine</code></li>
+                    <li>Create your first resource in minutes</li>
+                    <li>Connect to any API with custom data providers</li>
+                </ul>
+            </div>
+            
+            <div id="developer" class="doc-section" style="display:none;">
+                <h3>For Developers</h3>
+                <p>Refine provides extensive customization options and a flexible architecture:</p>
+                <ul>
+                    <li>Build your own UI with headless architecture</li>
+                    <li>Implement custom authentication providers</li>
+                    <li>Create reusable components with access to Refine hooks</li>
+                    <li>Extend functionality with plugins</li>
+                </ul>
+            </div>
+            
+            <div id="contributor" class="doc-section" style="display:none;">
+                <h3>For Contributors</h3>
+                <p>We welcome contributions to Refine! Here's how you can get involved:</p>
+                <ul>
+                    <li>Check our contribution guidelines</li>
+                    <li>Set up your local development environment</li>
+                    <li>Browse open issues to find something to work on</li>
+                    <li>Submit pull requests with tests and documentation</li>
+                </ul>
+            </div>
+            
+            <h2>💻 Code Example with Explanations</h2>
+            
+            <pre><code>import { useTable } from '@refinedev/core'; <span data-tippy-content="Hooks to manage data table states and operations">❓</span>
+
+const { tableQueryResult } = useTable({ 
+    resource: "posts" 
+}); <span data-tippy-content="Hooks into Refine's data management system">[?]</span></code></pre>
+            
+            <h2>🌟 Top Contributors</h2>
+            
+            <div class="contributor-images">
+                <img src="https://avatars.githubusercontent.com/u/1?v=4" alt="Contributor 1">
+                <img src="https://avatars.githubusercontent.com/u/2?v=4" alt="Contributor 2">
+                <img src="https://avatars.githubusercontent.com/u/3?v=4" alt="Contributor 3">
+                <img src="https://avatars.githubusercontent.com/u/4?v=4" alt="Contributor 4">
+                <img src="https://avatars.githubusercontent.com/u/5?v=4" alt="Contributor 5">
+                <img src="https://avatars.githubusercontent.com/u/6?v=4" alt="Contributor 6">
+                <img src="https://avatars.githubusercontent.com/u/7?v=4" alt="Contributor 7">
+                <img src="https://avatars.githubusercontent.com/u/8?v=4" alt="Contributor 8">
+            </div>
+            
+            <p>
+                <span class="badge" style="background-color: #28a745;">Documentation Champion</span>
+                <span class="badge" style="background-color: #0366d6;">Core Contributor</span>
+                <span class="badge" style="background-color: #6f42c1;">Plugin Creator</span>
+            </p>
+            
+            <h2>🌐 Community & Support</h2>
+            
+            <p>
+                <a href="https://discord.gg/refine"><img src="https://img.shields.io/discord/837692625737613362.svg?label=Discord&logo=discord&logoColor=white" alt="Discord"></a>
+                <a href="https://github.com/refinedev/refine/issues"><img src="https://img.shields.io/github/issues/refinedev/refine" alt="GitHub issues"></a>
+                <a href="https://twitter.com/refine_dev"><img src="https://img.shields.io/twitter/follow/refine_dev.svg?style=social&label=Follow"></a>
+            </p>
+            
+            <p>Join our active community on Discord for real-time help, discussions, and feature requests!</p>
+            
+            <h2>📝 License</h2>
+            
+            <p>Licensed under the MIT License. See <a href="https://github.com/refinedev/refine/blob/master/LICENSE">LICENSE</a> for more information.</p>
+        </article>
+    </div>
+
+    <script>
+        function setRole(role) {
+            ['user', 'developer', 'contributor'].forEach(r => {
+                document.getElementById(`${r}`).style.display = (r === role) ? 'block' : 'none';
+            });
+        }
+        
+        // Initialize tippy tooltips
+        tippy('[data-tippy-content]');
+
+        // Mock AI chat widget (would be replaced with actual implementation)
+        setTimeout(() => {
+            const chatWidget = document.createElement('div');
+            chatWidget.style.position = 'fixed';
+            chatWidget.style.bottom = '20px';
+            chatWidget.style.right = '20px';
+            chatWidget.style.backgroundColor = '#0366d6';
+            chatWidget.style.color = 'white';
+            chatWidget.style.width = '60px';
+            chatWidget.style.height = '60px';
+            chatWidget.style.borderRadius = '50%';
+            chatWidget.style.display = 'flex';
+            chatWidget.style.justifyContent = 'center';
+            chatWidget.style.alignItems = 'center';
+            chatWidget.style.boxShadow = '0 4px 12px rgba(0,0,0,0.15)';
+            chatWidget.style.cursor = 'pointer';
+            chatWidget.innerHTML = '💬';
+            chatWidget.style.fontSize = '24px';
+            
+            document.body.appendChild(chatWidget);
+            
+            chatWidget.addEventListener('click', () => {
+                alert('AI Assistant: Hi! 👋 How can I assist you with Refine today?');
+            });
+        }, 2000);
+    </script>
+</body>
+</html> 

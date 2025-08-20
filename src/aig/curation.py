@@ -14,6 +14,7 @@ import pandas as pd
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
 import re
+from .utils import normalize_edges
 
 
 def _flesch_reading_ease(text: str) -> float:
@@ -82,7 +83,7 @@ def score_clips(
     Args:
         clips_df: DataFrame with clips (quote, idea_id, start_s, end_s, episode_id)
         ideas_df: DataFrame with ideas (idea_id, label, degree_centrality, pmi_mean)
-        edges_df: DataFrame with edges (source, target, pmi, weight)
+        edges_df: DataFrame with edges (source_id, target_id, pmi, weight)
         seed_idea_ids: List of seed idea IDs to score proximity against
         weights: Optional weight dictionary for scoring factors
     
@@ -91,6 +92,9 @@ def score_clips(
     """
     if clips_df.empty:
         return clips_df.copy()
+    
+    # Normalize edge schema
+    edges_df = normalize_edges(edges_df)
     
     # Default weights
     if weights is None:
@@ -125,8 +129,8 @@ def score_clips(
             pmis = []
             for seed_id in seed_idea_ids:
                 # Check both directions in edges
-                edge1 = edges_df[(edges_df['source'] == seed_id) & (edges_df['target'] == clip_idea)]
-                edge2 = edges_df[(edges_df['source'] == clip_idea) & (edges_df['target'] == seed_id)]
+                edge1 = edges_df[(edges_df['source_id'] == seed_id) & (edges_df['target_id'] == clip_idea)]
+                edge2 = edges_df[(edges_df['source_id'] == clip_idea) & (edges_df['target_id'] == seed_id)]
                 
                 if not edge1.empty:
                     pmis.append(edge1.iloc[0]['pmi'])
@@ -258,6 +262,9 @@ def curate_clips(
     Returns:
         Tuple of (scored_clips, selected_picks)
     """
+    # Normalize edge schema
+    edges_df = normalize_edges(edges_df)
+    
     # Find seed idea IDs
     seed_ideas = ideas_df[
         ideas_df['label'].str.lower().str.contains(seed.lower(), na=False)

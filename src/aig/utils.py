@@ -72,3 +72,47 @@ def pair_key(a: str, b: str) -> Tuple[str, str]:
 
 def ensure_dir(path: str) -> None:
     os.makedirs(path, exist_ok=True)
+
+def normalize_edges(edges_df):
+    """
+    Normalize edge DataFrame schema for consistent column naming.
+    
+    Renames 'source'/'target' columns to 'source_id'/'target_id' if they exist.
+    Validates presence of required 'pmi' and 'weight' columns.
+    
+    Args:
+        edges_df: pandas DataFrame with edges
+        
+    Returns:
+        pandas DataFrame with normalized schema
+        
+    Raises:
+        ValueError: If required columns are missing
+    """
+    import pandas as pd
+    
+    if edges_df is None or edges_df.empty:
+        return edges_df
+    
+    # Make a copy to avoid modifying original
+    normalized = edges_df.copy()
+    
+    # Rename source/target to source_id/target_id if they exist
+    rename_map = {}
+    if 'source' in normalized.columns and 'source_id' not in normalized.columns:
+        rename_map['source'] = 'source_id'
+    if 'target' in normalized.columns and 'target_id' not in normalized.columns:
+        rename_map['target'] = 'target_id'
+    
+    if rename_map:
+        normalized = normalized.rename(columns=rename_map)
+    
+    # Validate required columns
+    required_columns = ['source_id', 'target_id', 'pmi', 'weight']
+    missing_columns = [col for col in required_columns if col not in normalized.columns]
+    
+    if missing_columns:
+        raise ValueError(f"Missing required edge columns: {missing_columns}. "
+                        f"Available columns: {list(normalized.columns)}")
+    
+    return normalized

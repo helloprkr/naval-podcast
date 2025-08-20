@@ -58,4 +58,4 @@ atomic_graph/
 .env.local
 
 # Build artifacts
-*.spec
+*.specembeddings_cache.jsonl

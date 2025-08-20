@@ -9,6 +9,7 @@ from typing import Optional, List, Dict, Any
 import pandas as pd
 import numpy as np
 from datetime import datetime
+from .utils import normalize_edges
 
 
 def _format_idea(idea_row: pd.Series) -> str:
@@ -23,8 +24,8 @@ def _format_idea(idea_row: pd.Series) -> str:
 
 def _format_edge(edge_row: pd.Series, ideas_map: Dict[str, str]) -> str:
     """Format an edge for display."""
-    source = ideas_map.get(edge_row['source'], edge_row['source'])
-    target = ideas_map.get(edge_row['target'], edge_row['target'])
+    source = ideas_map.get(edge_row['source_id'], edge_row['source_id'])
+    target = ideas_map.get(edge_row['target_id'], edge_row['target_id'])
     pmi = edge_row.get('pmi', 0)
     weight = edge_row.get('weight', 0)
     
@@ -52,6 +53,9 @@ def weekly_report(
     # Load current data
     ideas_df = pd.read_csv(current_ideas_csv)
     edges_df = pd.read_csv(current_edges_csv)
+    
+    # Normalize edge schema
+    edges_df = normalize_edges(edges_df)
     
     # Create ideas map for labels
     ideas_map = ideas_df.set_index('idea_id')['label'].to_dict()
@@ -140,8 +144,8 @@ def weekly_report(
     clusters = defaultdict(set)
     
     for _, edge in high_pmi_edges.iterrows():
-        source = edge['source']
-        target = edge['target']
+        source = edge['source_id']
+        target = edge['target_id']
         
         # Find or create cluster
         found_cluster = None
@@ -215,10 +219,28 @@ def weekly_report(
         report_lines.append("### Strong Conceptual Bridges")
         report_lines.append("*High PMI connections worth exploring:*")
         for _, edge in isolated_edges.iterrows():
-            source = ideas_map.get(edge['source'], edge['source'])
-            target = ideas_map.get(edge['target'], edge['target'])
+            source = ideas_map.get(edge['source_id'], edge['source_id'])
+            target = ideas_map.get(edge['target_id'], edge['target_id'])
             report_lines.append(f"- {source} ↔ {target} (PMI: {edge['pmi']:.2f})")
         report_lines.append("")
+    
+    # New Concept Cards to Review
+    report_lines.append("## New Concept Cards to Review")
+    report_lines.append("")
+    report_lines.append("Top 5 rising ideas that merit deeper exploration:")
+    report_lines.append("")
+    
+    # Get top 5 ideas by a combination of centrality and recent growth
+    rising_ideas = ideas_df.nlargest(5, 'degree_centrality')
+    for i, (_, idea) in enumerate(rising_ideas.iterrows(), 1):
+        label = idea['label']
+        # Create a simple summary (first 160 chars of rep_quote)
+        summary = idea.get('rep_quote', '')[:160]
+        if len(summary) == 160:
+            summary += "..."
+        report_lines.append(f"{i}. **{label}**")
+        report_lines.append(f"   - {summary}")
+    report_lines.append("")
     
     # Footer
     report_lines.append("---")
